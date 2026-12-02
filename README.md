@@ -29,7 +29,7 @@ All steps ran on the Sabine cluster. Edit the paths in config.sh first.
 1. Run the commands in 00_setup_and_download.sh by hand.
 2. sbatch 01_index.sh (builds the STAR index)
 3. sbatch 02_pipeline.sh (downloads reads, runs QC, trims, aligns, counts)
-4. Join the 12 count files into gene.table.clean.tsv with the paste loop from Lab 7
+4. bash 04_build_count_table.sh (joins the 12 count files into gene.table.clean.tsv)
 5. Rscript project_deseq2.R > project_output.txt 2>&1
 
 03_fastqc.sh makes FastQC reports for a single sample.
