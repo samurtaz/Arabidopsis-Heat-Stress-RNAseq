@@ -1,0 +1,203 @@
+Loading required package: S4Vectors
+Loading required package: stats4
+Loading required package: BiocGenerics
+Loading required package: generics
+
+Attaching package: ‘generics’
+
+The following objects are masked from ‘package:base’:
+
+    as.difftime, as.factor, as.ordered, intersect, is.element, setdiff,
+    setequal, union
+
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, is.unsorted, lapply, Map, mapply, match, mget,
+    order, paste, pmax, pmax.int, pmin, pmin.int, Position, rank,
+    rbind, Reduce, rownames, sapply, saveRDS, table, tapply, unique,
+    unsplit, which.max, which.min
+
+
+Attaching package: ‘S4Vectors’
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+Loading required package: IRanges
+Loading required package: GenomicRanges
+Loading required package: Seqinfo
+Loading required package: SummarizedExperiment
+Loading required package: MatrixGenerics
+Loading required package: matrixStats
+
+Attaching package: ‘MatrixGenerics’
+
+The following objects are masked from ‘package:matrixStats’:
+
+    colAlls, colAnyNAs, colAnys, colAvgsPerRowSet, colCollapse,
+    colCounts, colCummaxs, colCummins, colCumprods, colCumsums,
+    colDiffs, colIQRDiffs, colIQRs, colLogSumExps, colMadDiffs,
+    colMads, colMaxs, colMeans2, colMedians, colMins, colOrderStats,
+    colProds, colQuantiles, colRanges, colRanks, colSdDiffs, colSds,
+    colSums2, colTabulates, colVarDiffs, colVars, colWeightedMads,
+    colWeightedMeans, colWeightedMedians, colWeightedSds,
+    colWeightedVars, rowAlls, rowAnyNAs, rowAnys, rowAvgsPerColSet,
+    rowCollapse, rowCounts, rowCummaxs, rowCummins, rowCumprods,
+    rowCumsums, rowDiffs, rowIQRDiffs, rowIQRs, rowLogSumExps,
+    rowMadDiffs, rowMads, rowMaxs, rowMeans2, rowMedians, rowMins,
+    rowOrderStats, rowProds, rowQuantiles, rowRanges, rowRanks,
+    rowSdDiffs, rowSds, rowSums2, rowTabulates, rowVarDiffs, rowVars,
+    rowWeightedMads, rowWeightedMeans, rowWeightedMedians,
+    rowWeightedSds, rowWeightedVars
+
+Loading required package: Biobase
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+
+Attaching package: ‘Biobase’
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+[1] 60343    12
+ [1] "SRR4033018.sam.gene.counts" "SRR4033019.sam.gene.counts"
+ [3] "SRR4033020.sam.gene.counts" "SRR4033021.sam.gene.counts"
+ [5] "SRR4033022.sam.gene.counts" "SRR4033023.sam.gene.counts"
+ [7] "SRR4033024.sam.gene.counts" "SRR4033025.sam.gene.counts"
+ [9] "SRR4033026.sam.gene.counts" "SRR4033027.sam.gene.counts"
+[11] "SRR4033028.sam.gene.counts" "SRR4033029.sam.gene.counts"
+estimating size factors
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+log2 fold change (MLE): treatment heat vs control 
+Wald test p-value: treatment heat vs control 
+DataFrame with 60343 rows and 6 columns
+                                baseMean log2FoldChange     lfcSE       stat
+                               <numeric>      <numeric> <numeric>  <numeric>
+gene-DA397_mgp01                       0             NA        NA         NA
+gene-DA397_mgp19                       0             NA        NA         NA
+gene-DA397_mgp21                       0             NA        NA         NA
+gene-DA397_mgp23                       0             NA        NA         NA
+gene-DA397_mgp24                       0             NA        NA         NA
+...                                  ...            ...       ...        ...
+rna-gnl|WGS:|mrna.AT5G63941-RA   0.00000             NA        NA         NA
+rna-gnl|WGS:|mrna.AT5G64501-RA   0.00000             NA        NA         NA
+rna-gnl|WGS:|mrna.AT5G66045-RA   0.00000             NA        NA         NA
+rna-gnl|WGS:|mrna.AT5G66045-RB   0.00000             NA        NA         NA
+rna-gnl|WGS:|mrna.AT5G66455-RA   7.19189     -0.0248315   0.43786 -0.0567111
+                                  pvalue      padj
+                               <numeric> <numeric>
+gene-DA397_mgp01                      NA        NA
+gene-DA397_mgp19                      NA        NA
+gene-DA397_mgp21                      NA        NA
+gene-DA397_mgp23                      NA        NA
+gene-DA397_mgp24                      NA        NA
+...                                  ...       ...
+rna-gnl|WGS:|mrna.AT5G63941-RA        NA        NA
+rna-gnl|WGS:|mrna.AT5G64501-RA        NA        NA
+rna-gnl|WGS:|mrna.AT5G66045-RA        NA        NA
+rna-gnl|WGS:|mrna.AT5G66045-RB        NA        NA
+rna-gnl|WGS:|mrna.AT5G66455-RA  0.954775  0.975036
+using ntop=500 top features by variance
+using ntop=500 top features by variance
+                                  PC1        PC2       group
+SRR4033018.sam.gene.counts -20.215593  -6.123852    heat:101
+SRR4033019.sam.gene.counts -27.771983 -14.312895    heat:101
+SRR4033020.sam.gene.counts -41.471414 -26.860319    heat:101
+SRR4033021.sam.gene.counts  37.354171  -9.305596 control:101
+SRR4033022.sam.gene.counts  47.767390  -2.324573 control:101
+SRR4033023.sam.gene.counts  45.569163  -3.777058 control:101
+SRR4033024.sam.gene.counts  11.680215   4.358982  control:51
+SRR4033025.sam.gene.counts   7.787358   5.417746  control:51
+SRR4033026.sam.gene.counts   9.184363   4.102879 control:101
+SRR4033027.sam.gene.counts -22.869740  15.300144     heat:51
+SRR4033028.sam.gene.counts -24.776200  15.693407     heat:51
+SRR4033029.sam.gene.counts -22.237731  17.831135     heat:51
+                                                 name treatment readlength
+SRR4033018.sam.gene.counts SRR4033018.sam.gene.counts      heat        101
+SRR4033019.sam.gene.counts SRR4033019.sam.gene.counts      heat        101
+SRR4033020.sam.gene.counts SRR4033020.sam.gene.counts      heat        101
+SRR4033021.sam.gene.counts SRR4033021.sam.gene.counts   control        101
+SRR4033022.sam.gene.counts SRR4033022.sam.gene.counts   control        101
+SRR4033023.sam.gene.counts SRR4033023.sam.gene.counts   control        101
+SRR4033024.sam.gene.counts SRR4033024.sam.gene.counts   control         51
+SRR4033025.sam.gene.counts SRR4033025.sam.gene.counts   control         51
+SRR4033026.sam.gene.counts SRR4033026.sam.gene.counts   control        101
+SRR4033027.sam.gene.counts SRR4033027.sam.gene.counts      heat         51
+SRR4033028.sam.gene.counts SRR4033028.sam.gene.counts      heat         51
+SRR4033029.sam.gene.counts SRR4033029.sam.gene.counts      heat         51
+                           sizeFactor
+SRR4033018.sam.gene.counts  0.9500080
+SRR4033019.sam.gene.counts  0.9495146
+SRR4033020.sam.gene.counts  0.8321146
+SRR4033021.sam.gene.counts  1.0463239
+SRR4033022.sam.gene.counts  1.0775767
+SRR4033023.sam.gene.counts  1.4182010
+SRR4033024.sam.gene.counts  1.0645060
+SRR4033025.sam.gene.counts  1.1196837
+SRR4033026.sam.gene.counts  1.4733522
+SRR4033027.sam.gene.counts  0.6095866
+SRR4033028.sam.gene.counts  0.9018708
+SRR4033029.sam.gene.counts  0.9543892
+[1] 0.7435136 0.1360622
+
+out of 21459 with nonzero total read count
+adjusted p-value < 0.05
+LFC > 2.00 (up)    : 44, 0.21%
+LFC < -2.00 (down) : 1, 0.0047%
+outliers [1]       : 15, 0.07%
+low counts [2]     : 9031, 42%
+(mean count < 2)
+[1] see 'cooksCutoff' argument of ?results
+[2] see 'independentFiltering' argument of ?results
+
+log2 fold change (MLE): treatment heat vs control 
+Wald test p-value: treatment heat vs control 
+DataFrame with 6 rows and 6 columns
+                                 baseMean log2FoldChange     lfcSE      stat
+                                <numeric>      <numeric> <numeric> <numeric>
+rna-NM_116200.2                  808.7249       10.21062  0.683922  14.92951
+rna-gnl|WGS:|mrna.AT1G67010-RA    94.4620        7.69656  1.357527   5.66954
+rna-NM_129817.2                   17.0008        7.29188  2.243309   3.25050
+rna-NM_100614.3                48890.1955        7.04018  0.836608   8.41514
+rna-NM_117958.2                   14.1882        7.03121  2.065266   3.40450
+rna-NM_100483.3                  300.2921        6.85720  0.536974  12.77009
+                                    pvalue        padj
+                                 <numeric>   <numeric>
+rna-NM_116200.2                1.66834e-33 2.07091e-29
+rna-gnl|WGS:|mrna.AT1G67010-RA 1.35669e-05 6.47716e-03
+rna-NM_129817.2                         NA          NA
+rna-NM_100614.3                8.47988e-10 1.50373e-06
+rna-NM_117958.2                7.42930e-03 7.26141e-01
+rna-NM_100483.3                7.44795e-20 2.31129e-16
+[1] "rna-NM_116200.2"                "rna-gnl|WGS:|mrna.AT1G67010-RA"
+[3] "rna-NM_129817.2"                "rna-NM_100614.3"               
+[5] "rna-NM_117958.2"               
+pdf 
+  2 

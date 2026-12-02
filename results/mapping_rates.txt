@@ -1,0 +1,12 @@
+align/SRR4033018.Log.final.out:                        Uniquely mapped reads % |	97.69%
+align/SRR4033019.Log.final.out:                        Uniquely mapped reads % |	97.73%
+align/SRR4033020.Log.final.out:                        Uniquely mapped reads % |	95.62%
+align/SRR4033021.Log.final.out:                        Uniquely mapped reads % |	97.80%
+align/SRR4033022.Log.final.out:                        Uniquely mapped reads % |	97.88%
+align/SRR4033023.Log.final.out:                        Uniquely mapped reads % |	96.61%
+align/SRR4033024.Log.final.out:                        Uniquely mapped reads % |	96.43%
+align/SRR4033025.Log.final.out:                        Uniquely mapped reads % |	96.27%
+align/SRR4033026.Log.final.out:                        Uniquely mapped reads % |	93.87%
+align/SRR4033027.Log.final.out:                        Uniquely mapped reads % |	96.43%
+align/SRR4033028.Log.final.out:                        Uniquely mapped reads % |	96.70%
+align/SRR4033029.Log.final.out:                        Uniquely mapped reads % |	96.84%
