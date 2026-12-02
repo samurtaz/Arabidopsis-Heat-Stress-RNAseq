@@ -1,6 +1,7 @@
 # Heat Stress RNA-seq in Arabidopsis thaliana
 
 Course: BIOL 4324 Bioinformatics
+
 Author: Syed Murtaza
 
 ## Biological question
