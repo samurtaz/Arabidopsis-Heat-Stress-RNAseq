@@ -1,0 +1,17 @@
+reads/
+reads_qc/
+trimmed_qc/
+trimmed/
+align/
+star_index/
+genome/
+sratoolkit*/
+qc_raw/
+qc_trimmed/
+counts/
+*.tar.gz
+*.fastq
+*.bam
+Rplots.pdf
+tmp
+tmp2
