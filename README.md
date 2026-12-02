@@ -13,7 +13,7 @@ expression after heat stress?
 - 12 SRA runs: SRR4033018 to SRR4033029
 - Wild-type Col-0 leaves, paired-end, Illumina HiSeq 2000
 - 6 heat stress samples and 6 no stress samples
-- Read length is 2x101 for 8 runs and 2x51 for 4 runs
+- Read length is 2x101 for 7 runs and 2x51 for 5 runs
 - See sample_table.tsv
 
 ## Reference
