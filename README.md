@@ -21,7 +21,7 @@ TAIR10.1 genome and annotation (NCBI RefSeq GCF_000001735.4)
 
 ## Software and versions
 SRA Toolkit 3.4.1, FastQC v0.13.0, fastp 1.4.0, STAR 2.7.11b,
-HTSeq 2.1.2, OpenJDK 25.0.4, R 4.5.3, DESeq2 (version to add), ggplot2 (version to add)
+HTSeq 2.1.2, OpenJDK 25.0.4, R 4.5.3, DESeq2 1.50.2, ggplot2 4.0.3
 
 ## Workbook: how to run the project
 All steps ran on the Sabine cluster. Edit the paths in config.sh first.
@@ -42,7 +42,12 @@ All steps ran on the Sabine cluster. Edit the paths in config.sh first.
 - Read length may be a batch effect. The PCA plot is colored by read length.
 
 ## Results
-To be added when the pipeline finishes.
+- 93.87% to 97.88% of reads mapped uniquely (results/mapping_rates.txt)
+- 44 genes up and 1 gene down in heat (more than 4-fold, adjusted p < 0.05)
+- Top gene: HSFA7B (AT3G63350)
+- Figures: results/pca_heat_vs_control.png and results/top5_heat_genes.png
+- DESeq2 output: results/project_output.txt
+- Count table: results/gene.table.clean.tsv
 
 ## Paper
 To be added.
