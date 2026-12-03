@@ -25,7 +25,7 @@ TAIR10.1 genome and annotation (NCBI RefSeq GCF_000001735.4)
 
 ## Software and versions
 SRA Toolkit 3.4.1, FastQC v0.13.0, fastp 1.4.0, STAR 2.7.11b, HTSeq 2.1.2,
-OpenJDK 25.0.4, R 4.5.3, DESeq2 1.50.2, ggplot2 4.0.3
+Conda 26.5.3 (environment for R, DESeq2, and ggplot2), OpenJDK 25.0.4, R 4.5.3, DESeq2 1.50.2, ggplot2 4.0.3
 
 ## Workbook: how to run the project
 All steps ran on the Sabine cluster. Edit the paths in config.sh first.
