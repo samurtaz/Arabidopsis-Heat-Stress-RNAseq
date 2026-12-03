@@ -1,18 +1,22 @@
-# Heat Stress RNA-seq in Arabidopsis thaliana
+# Heat Stress and HSFA1b Overexpression in Arabidopsis thaliana: RNA-seq Analysis
 
 Course: BIOL 4324 Bioinformatics
 
 Author: Syed Murtaza
 
 ## Biological question
-Which genes in wild-type Arabidopsis thaliana leaves change their
-expression after heat stress?
+Which genes in Arabidopsis thaliana leaves are expressed differently under heat
+stress compared with non-stress conditions, and how does overexpression of the
+transcription factor HSFA1b change that response?
 
 ## Data
 - Source: NCBI BioProject PRJNA339001
-- 12 SRA runs: SRR4033018 to SRR4033029
-- Wild-type Col-0 leaves, paired-end, Illumina HiSeq 2000
-- 6 heat stress samples and 6 no stress samples
+- 12 SRA runs: SRR4033018 to SRR4033029, paired-end, Illumina HiSeq 2000
+- 4 groups with 3 samples each:
+  - wild type, heat stress (SRR4033018 to SRR4033020)
+  - wild type, no stress (SRR4033021 to SRR4033023)
+  - HSFA1b overexpressor, no stress (SRR4033024 to SRR4033026)
+  - HSFA1b overexpressor, heat stress (SRR4033027 to SRR4033029)
 - Read length is 2x101 for 7 runs and 2x51 for 5 runs
 - See sample_table.tsv
 
@@ -20,8 +24,8 @@ expression after heat stress?
 TAIR10.1 genome and annotation (NCBI RefSeq GCF_000001735.4)
 
 ## Software and versions
-SRA Toolkit 3.4.1, FastQC v0.13.0, fastp 1.4.0, STAR 2.7.11b,
-HTSeq 2.1.2, OpenJDK 25.0.4, R 4.5.3, DESeq2 1.50.2, ggplot2 4.0.3
+SRA Toolkit 3.4.1, FastQC v0.13.0, fastp 1.4.0, STAR 2.7.11b, HTSeq 2.1.2,
+OpenJDK 25.0.4, R 4.5.3, DESeq2 1.50.2, ggplot2 4.0.3
 
 ## Workbook: how to run the project
 All steps ran on the Sabine cluster. Edit the paths in config.sh first.
@@ -39,15 +43,15 @@ All steps ran on the Sabine cluster. Edit the paths in config.sh first.
 - Large files (reads, BAM files, genome, index) are not in this repository.
 - Gene IDs are transcript IDs because HTSeq counted by the Parent attribute.
 - Library strandedness was unknown, so HTSeq used -s no.
-- Read length may be a batch effect. The PCA plot is colored by read length.
+- Read length and genotype overlap, so they cannot be separated.
 
 ## Results
 - 93.87% to 97.88% of reads mapped uniquely (results/mapping_rates.txt)
-- 44 genes up and 1 gene down in heat (more than 4-fold, adjusted p < 0.05)
-- Top gene: HSFA7B (AT3G63350)
-- Figures: results/pca_heat_vs_control.png and results/top5_heat_genes.png
+- Wild type, heat vs control: 238 genes up and 2 down (more than 4-fold, adjusted p < 0.05)
+- Overexpressor, heat vs control: 56 genes up and 4 down
+- Overexpressor vs wild type without stress: 142 genes up and 4 down
+- 90 of those 142 genes are also raised by heat in wild type
+- Figures: results/pca_all_samples.png and results/top5_WT_heat_genes.png
+- Tables: results/results_*.csv
 - DESeq2 output: results/project_output.txt
 - Count table: results/gene.table.clean.tsv
-
-## Paper
-To be added.
