@@ -1,13 +1,13 @@
-run	biosample	geo_sample	treatment	genotype	spot_length	read_length_per_mate	layout
-SRR4033018	SAMN05578496	GSM2280286	heat stress	wild type	202	101	paired
-SRR4033019	SAMN05578507	GSM2280287	heat stress	wild type	202	101	paired
-SRR4033020	SAMN05578506	GSM2280288	heat stress	wild type	202	101	paired
-SRR4033021	SAMN05578504	GSM2280289	no stress	wild type	202	101	paired
-SRR4033022	SAMN05578501	GSM2280290	no stress	wild type	202	101	paired
-SRR4033023	SAMN05578502	GSM2280291	no stress	wild type	202	101	paired
-SRR4033024	SAMN05578500	GSM2280292	no stress	wild type	102	51	paired
-SRR4033025	SAMN05578505	GSM2280293	no stress	wild type	102	51	paired
-SRR4033026	SAMN05578503	GSM2280294	no stress	wild type	202	101	paired
-SRR4033027	SAMN05578497	GSM2280295	heat stress	wild type	102	51	paired
-SRR4033028	SAMN05578499	GSM2280296	heat stress	wild type	102	51	paired
-SRR4033029	SAMN05578498	GSM2280297	heat stress	wild type	102	51	paired
+run	biosample	geo_sample	genotype	treatment	spot_length	read_length_per_mate	layout
+SRR4033018	SAMN05578496	GSM2280286	wild type	heat stress	202	101	paired
+SRR4033019	SAMN05578507	GSM2280287	wild type	heat stress	202	101	paired
+SRR4033020	SAMN05578506	GSM2280288	wild type	heat stress	202	101	paired
+SRR4033021	SAMN05578504	GSM2280289	wild type	no stress	202	101	paired
+SRR4033022	SAMN05578501	GSM2280290	wild type	no stress	202	101	paired
+SRR4033023	SAMN05578502	GSM2280291	wild type	no stress	202	101	paired
+SRR4033024	SAMN05578500	GSM2280292	HSFA1b overexpressor	no stress	102	51	paired
+SRR4033025	SAMN05578505	GSM2280293	HSFA1b overexpressor	no stress	102	51	paired
+SRR4033026	SAMN05578503	GSM2280294	HSFA1b overexpressor	no stress	202	101	paired
+SRR4033027	SAMN05578497	GSM2280295	HSFA1b overexpressor	heat stress	102	51	paired
+SRR4033028	SAMN05578499	GSM2280296	HSFA1b overexpressor	heat stress	102	51	paired
+SRR4033029	SAMN05578498	GSM2280297	HSFA1b overexpressor	heat stress	102	51	paired

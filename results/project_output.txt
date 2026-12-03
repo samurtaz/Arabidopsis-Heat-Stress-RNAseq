@@ -89,115 +89,169 @@ The following objects are masked from ‘package:matrixStats’:
  [7] "SRR4033024.sam.gene.counts" "SRR4033025.sam.gene.counts"
  [9] "SRR4033026.sam.gene.counts" "SRR4033027.sam.gene.counts"
 [11] "SRR4033028.sam.gene.counts" "SRR4033029.sam.gene.counts"
+                           genotype treatment      group
+SRR4033018.sam.gene.counts       WT      heat    WT_heat
+SRR4033019.sam.gene.counts       WT      heat    WT_heat
+SRR4033020.sam.gene.counts       WT      heat    WT_heat
+SRR4033021.sam.gene.counts       WT   control WT_control
+SRR4033022.sam.gene.counts       WT   control WT_control
+SRR4033023.sam.gene.counts       WT   control WT_control
+SRR4033024.sam.gene.counts       OE   control OE_control
+SRR4033025.sam.gene.counts       OE   control OE_control
+SRR4033026.sam.gene.counts       OE   control OE_control
+SRR4033027.sam.gene.counts       OE      heat    OE_heat
+SRR4033028.sam.gene.counts       OE      heat    OE_heat
+SRR4033029.sam.gene.counts       OE      heat    OE_heat
 estimating size factors
 estimating dispersions
 gene-wise dispersion estimates
 mean-dispersion relationship
 final dispersion estimates
 fitting model and testing
-log2 fold change (MLE): treatment heat vs control 
-Wald test p-value: treatment heat vs control 
-DataFrame with 60343 rows and 6 columns
-                                baseMean log2FoldChange     lfcSE       stat
-                               <numeric>      <numeric> <numeric>  <numeric>
-gene-DA397_mgp01                       0             NA        NA         NA
-gene-DA397_mgp19                       0             NA        NA         NA
-gene-DA397_mgp21                       0             NA        NA         NA
-gene-DA397_mgp23                       0             NA        NA         NA
-gene-DA397_mgp24                       0             NA        NA         NA
-...                                  ...            ...       ...        ...
-rna-gnl|WGS:|mrna.AT5G63941-RA   0.00000             NA        NA         NA
-rna-gnl|WGS:|mrna.AT5G64501-RA   0.00000             NA        NA         NA
-rna-gnl|WGS:|mrna.AT5G66045-RA   0.00000             NA        NA         NA
-rna-gnl|WGS:|mrna.AT5G66045-RB   0.00000             NA        NA         NA
-rna-gnl|WGS:|mrna.AT5G66455-RA   7.19189     -0.0248315   0.43786 -0.0567111
-                                  pvalue      padj
-                               <numeric> <numeric>
-gene-DA397_mgp01                      NA        NA
-gene-DA397_mgp19                      NA        NA
-gene-DA397_mgp21                      NA        NA
-gene-DA397_mgp23                      NA        NA
-gene-DA397_mgp24                      NA        NA
-...                                  ...       ...
-rna-gnl|WGS:|mrna.AT5G63941-RA        NA        NA
-rna-gnl|WGS:|mrna.AT5G64501-RA        NA        NA
-rna-gnl|WGS:|mrna.AT5G66045-RA        NA        NA
-rna-gnl|WGS:|mrna.AT5G66045-RB        NA        NA
-rna-gnl|WGS:|mrna.AT5G66455-RA  0.954775  0.975036
 using ntop=500 top features by variance
 using ntop=500 top features by variance
-                                  PC1        PC2       group
-SRR4033018.sam.gene.counts -20.215593  -6.123852    heat:101
-SRR4033019.sam.gene.counts -27.771983 -14.312895    heat:101
-SRR4033020.sam.gene.counts -41.471414 -26.860319    heat:101
-SRR4033021.sam.gene.counts  37.354171  -9.305596 control:101
-SRR4033022.sam.gene.counts  47.767390  -2.324573 control:101
-SRR4033023.sam.gene.counts  45.569163  -3.777058 control:101
-SRR4033024.sam.gene.counts  11.680215   4.358982  control:51
-SRR4033025.sam.gene.counts   7.787358   5.417746  control:51
-SRR4033026.sam.gene.counts   9.184363   4.102879 control:101
-SRR4033027.sam.gene.counts -22.869740  15.300144     heat:51
-SRR4033028.sam.gene.counts -24.776200  15.693407     heat:51
-SRR4033029.sam.gene.counts -22.237731  17.831135     heat:51
-                                                 name treatment readlength
-SRR4033018.sam.gene.counts SRR4033018.sam.gene.counts      heat        101
-SRR4033019.sam.gene.counts SRR4033019.sam.gene.counts      heat        101
-SRR4033020.sam.gene.counts SRR4033020.sam.gene.counts      heat        101
-SRR4033021.sam.gene.counts SRR4033021.sam.gene.counts   control        101
-SRR4033022.sam.gene.counts SRR4033022.sam.gene.counts   control        101
-SRR4033023.sam.gene.counts SRR4033023.sam.gene.counts   control        101
-SRR4033024.sam.gene.counts SRR4033024.sam.gene.counts   control         51
-SRR4033025.sam.gene.counts SRR4033025.sam.gene.counts   control         51
-SRR4033026.sam.gene.counts SRR4033026.sam.gene.counts   control        101
-SRR4033027.sam.gene.counts SRR4033027.sam.gene.counts      heat         51
-SRR4033028.sam.gene.counts SRR4033028.sam.gene.counts      heat         51
-SRR4033029.sam.gene.counts SRR4033029.sam.gene.counts      heat         51
-                           sizeFactor
-SRR4033018.sam.gene.counts  0.9500080
-SRR4033019.sam.gene.counts  0.9495146
-SRR4033020.sam.gene.counts  0.8321146
-SRR4033021.sam.gene.counts  1.0463239
-SRR4033022.sam.gene.counts  1.0775767
-SRR4033023.sam.gene.counts  1.4182010
-SRR4033024.sam.gene.counts  1.0645060
-SRR4033025.sam.gene.counts  1.1196837
-SRR4033026.sam.gene.counts  1.4733522
-SRR4033027.sam.gene.counts  0.6095866
-SRR4033028.sam.gene.counts  0.9018708
-SRR4033029.sam.gene.counts  0.9543892
-[1] 0.7435136 0.1360622
+                                  PC1        PC2      group
+SRR4033018.sam.gene.counts -18.476554  -4.615446    WT:heat
+SRR4033019.sam.gene.counts -24.119385 -11.601750    WT:heat
+SRR4033020.sam.gene.counts -35.768235 -22.431025    WT:heat
+SRR4033021.sam.gene.counts  32.308923  -7.680476 WT:control
+SRR4033022.sam.gene.counts  39.590661  -2.230710 WT:control
+SRR4033023.sam.gene.counts  38.319324  -3.396401 WT:control
+SRR4033024.sam.gene.counts  10.783725   3.493330 OE:control
+SRR4033025.sam.gene.counts   8.155802   4.592549 OE:control
+SRR4033026.sam.gene.counts   9.353008   3.475478 OE:control
+SRR4033027.sam.gene.counts -19.241689  12.721874    OE:heat
+SRR4033028.sam.gene.counts -21.646378  12.861603    OE:heat
+SRR4033029.sam.gene.counts -19.259202  14.810975    OE:heat
+                                                 name genotype treatment
+SRR4033018.sam.gene.counts SRR4033018.sam.gene.counts       WT      heat
+SRR4033019.sam.gene.counts SRR4033019.sam.gene.counts       WT      heat
+SRR4033020.sam.gene.counts SRR4033020.sam.gene.counts       WT      heat
+SRR4033021.sam.gene.counts SRR4033021.sam.gene.counts       WT   control
+SRR4033022.sam.gene.counts SRR4033022.sam.gene.counts       WT   control
+SRR4033023.sam.gene.counts SRR4033023.sam.gene.counts       WT   control
+SRR4033024.sam.gene.counts SRR4033024.sam.gene.counts       OE   control
+SRR4033025.sam.gene.counts SRR4033025.sam.gene.counts       OE   control
+SRR4033026.sam.gene.counts SRR4033026.sam.gene.counts       OE   control
+SRR4033027.sam.gene.counts SRR4033027.sam.gene.counts       OE      heat
+SRR4033028.sam.gene.counts SRR4033028.sam.gene.counts       OE      heat
+SRR4033029.sam.gene.counts SRR4033029.sam.gene.counts       OE      heat
+                              group.1 sizeFactor
+SRR4033018.sam.gene.counts    WT_heat  0.9500080
+SRR4033019.sam.gene.counts    WT_heat  0.9495146
+SRR4033020.sam.gene.counts    WT_heat  0.8321146
+SRR4033021.sam.gene.counts WT_control  1.0463239
+SRR4033022.sam.gene.counts WT_control  1.0775767
+SRR4033023.sam.gene.counts WT_control  1.4182010
+SRR4033024.sam.gene.counts OE_control  1.0645060
+SRR4033025.sam.gene.counts OE_control  1.1196837
+SRR4033026.sam.gene.counts OE_control  1.4733522
+SRR4033027.sam.gene.counts    OE_heat  0.6095866
+SRR4033028.sam.gene.counts    OE_heat  0.9018708
+SRR4033029.sam.gene.counts    OE_heat  0.9543892
+[1] 0.7612635 0.1301007
 
 out of 21459 with nonzero total read count
 adjusted p-value < 0.05
-LFC > 2.00 (up)    : 44, 0.21%
-LFC < -2.00 (down) : 1, 0.0047%
-outliers [1]       : 15, 0.07%
-low counts [2]     : 9031, 42%
-(mean count < 2)
+LFC > 2.00 (up)    : 238, 1.1%
+LFC < -2.00 (down) : 2, 0.0093%
+outliers [1]       : 10, 0.047%
+low counts [2]     : 9409, 44%
+(mean count < 3)
 [1] see 'cooksCutoff' argument of ?results
 [2] see 'independentFiltering' argument of ?results
 
-log2 fold change (MLE): treatment heat vs control 
-Wald test p-value: treatment heat vs control 
-DataFrame with 6 rows and 6 columns
-                                 baseMean log2FoldChange     lfcSE      stat
-                                <numeric>      <numeric> <numeric> <numeric>
-rna-NM_116200.2                  808.7249       10.21062  0.683922  14.92951
-rna-gnl|WGS:|mrna.AT1G67010-RA    94.4620        7.69656  1.357527   5.66954
-rna-NM_129817.2                   17.0008        7.29188  2.243309   3.25050
-rna-NM_100614.3                48890.1955        7.04018  0.836608   8.41514
-rna-NM_117958.2                   14.1882        7.03121  2.065266   3.40450
-rna-NM_100483.3                  300.2921        6.85720  0.536974  12.77009
-                                    pvalue        padj
-                                 <numeric>   <numeric>
-rna-NM_116200.2                1.66834e-33 2.07091e-29
-rna-gnl|WGS:|mrna.AT1G67010-RA 1.35669e-05 6.47716e-03
-rna-NM_129817.2                         NA          NA
-rna-NM_100614.3                8.47988e-10 1.50373e-06
-rna-NM_117958.2                7.42930e-03 7.26141e-01
-rna-NM_100483.3                7.44795e-20 2.31129e-16
-[1] "rna-NM_116200.2"                "rna-gnl|WGS:|mrna.AT1G67010-RA"
-[3] "rna-NM_129817.2"                "rna-NM_100614.3"               
-[5] "rna-NM_117958.2"               
+
+out of 21459 with nonzero total read count
+adjusted p-value < 0.05
+LFC > 2.00 (up)    : 56, 0.26%
+LFC < -2.00 (down) : 4, 0.019%
+outliers [1]       : 10, 0.047%
+low counts [2]     : 7903, 37%
+(mean count < 1)
+[1] see 'cooksCutoff' argument of ?results
+[2] see 'independentFiltering' argument of ?results
+
+
+out of 21459 with nonzero total read count
+adjusted p-value < 0.05
+LFC > 1.00 (up)    : 104, 0.48%
+LFC < -1.00 (down) : 123, 0.57%
+outliers [1]       : 10, 0.047%
+low counts [2]     : 9785, 46%
+(mean count < 4)
+[1] see 'cooksCutoff' argument of ?results
+[2] see 'independentFiltering' argument of ?results
+
+
+out of 21459 with nonzero total read count
+adjusted p-value < 0.05
+LFC > 1.00 (up)    : 142, 0.66%
+LFC < -1.00 (down) : 4, 0.019%
+outliers [1]       : 10, 0.047%
+low counts [2]     : 9785, 46%
+(mean count < 4)
+[1] see 'cooksCutoff' argument of ?results
+[2] see 'independentFiltering' argument of ?results
+
+[1] 240
+[1] 60
+[1] 41
+log2 fold change (MLE): group WT_heat vs WT_control 
+Wald test p-value: group WT_heat vs WT_control 
+DataFrame with 10 rows and 6 columns
+                 baseMean log2FoldChange     lfcSE      stat       pvalue
+                <numeric>      <numeric> <numeric> <numeric>    <numeric>
+rna-NM_104232.4  47513.72       13.12581 0.2886277   45.4766  0.00000e+00
+rna-NM_104679.4  16540.38       10.79467 0.2209354   48.8589  0.00000e+00
+rna-NM_121240.3  50572.09       11.66823 0.2335246   49.9657  0.00000e+00
+rna-NM_121249.5  14351.38        5.79142 0.0817586   70.8357  0.00000e+00
+rna-NM_130187.4  42091.31       10.02353 0.1866808   53.6934  0.00000e+00
+rna-NM_124523.3  22072.28       10.00195 0.2251209   44.4292 4.94035e-277
+rna-NM_128504.4  49617.81       11.30623 0.2639288   42.8382 1.18912e-272
+rna-NM_115050.2   4815.36        9.55855 0.2151509   44.4272 1.11875e-270
+rna-NM_101471.3  84319.64       10.01657 0.2307563   43.4076 9.67007e-265
+rna-NM_118250.5   7369.65        7.79915 0.1740879   44.8001 1.31060e-243
+                        padj
+                   <numeric>
+rna-NM_104232.4  0.00000e+00
+rna-NM_104679.4  0.00000e+00
+rna-NM_121240.3  0.00000e+00
+rna-NM_121249.5  0.00000e+00
+rna-NM_130187.4  0.00000e+00
+rna-NM_124523.3 9.91364e-274
+rna-NM_128504.4 2.04529e-269
+rna-NM_115050.2 1.68372e-267
+rna-NM_101471.3 1.29364e-261
+rna-NM_118250.5 1.57796e-240
+log2 fold change (MLE): group OE_heat vs OE_control 
+Wald test p-value: group OE heat vs OE control 
+DataFrame with 10 rows and 6 columns
+                 baseMean log2FoldChange     lfcSE      stat      pvalue
+                <numeric>      <numeric> <numeric> <numeric>   <numeric>
+rna-NM_104679.4 16540.380        4.89857  0.165075   29.6748 2.53418e-69
+rna-NM_115050.2  4815.365        4.31605  0.147304   29.3003 5.26685e-56
+rna-NM_117093.4 23011.469        5.59664  0.245473   22.7994 6.55079e-49
+rna-NM_100614.3 48890.196        5.80398  0.279967   20.7309 2.38413e-42
+rna-NM_104232.4 47513.721        4.14620  0.180445   22.9777 6.36085e-33
+rna-NM_116200.2   808.725        8.09261  0.547776   14.7736 4.87802e-29
+rna-NM_123126.3 10239.680        3.69371  0.156203   23.6468 1.07640e-27
+rna-NM_101471.3 84319.641        4.34866  0.219231   19.8360 4.41369e-27
+rna-NM_127658.4   390.821        5.15099  0.306488   16.8065 4.29393e-25
+rna-NM_124523.3 22072.283        3.89230  0.197708   19.6872 5.28282e-22
+                       padj
+                  <numeric>
+rna-NM_104679.4 3.43280e-65
+rna-NM_115050.2 3.56724e-52
+rna-NM_117093.4 2.95790e-45
+rna-NM_100614.3 8.07386e-39
+rna-NM_104232.4 1.72328e-29
+rna-NM_116200.2 1.10129e-25
+rna-NM_123126.3 2.08299e-24
+rna-NM_101471.3 7.47349e-24
+rna-NM_127658.4 6.46284e-22
+rna-NM_124523.3 7.15611e-19
+[1] "rna-NM_104232.4" "rna-NM_104679.4" "rna-NM_121240.3" "rna-NM_121249.5"
+[5] "rna-NM_130187.4"
 pdf 
   2 
